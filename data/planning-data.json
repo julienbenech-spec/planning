@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-01T16:19:03.839Z",
+  "savedAt": "2026-12-01T16:19:08.912Z",
   "data": {
     "restaurants": [
       {
@@ -38223,17 +38223,7 @@
           }
         },
         "emtkhrp8eh7bl": {
-          "days": {
-            "2026-11-06": {
-              "kind": "absence",
-              "absenceType": "CP",
-              "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
-            }
-          }
+          "days": {}
         },
         "emtn0ylfoj8h8": {
           "days": {
