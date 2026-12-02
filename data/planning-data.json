@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-01T16:19:08.912Z",
+  "savedAt": "2026-12-02T15:05:16.248Z",
   "data": {
     "restaurants": [
       {
@@ -38648,6 +38648,160 @@
         },
         "emwds5lons6lk": {
           "days": {}
+        },
+        "emwds77wuvevh": {
+          "days": {
+            "2026-11-09": {
+              "kind": "work",
+              "services": [
+                {
+                  "start": "17:00",
+                  "end": "22:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtn21sq6et5k"
+                }
+              ],
+              "actual": null,
+              "validated": false,
+              "note": "",
+              "absenceType": ""
+            },
+            "2026-11-10": {
+              "kind": "work",
+              "services": [
+                {
+                  "start": "17:00",
+                  "end": "22:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtn21sq6et5k"
+                }
+              ],
+              "actual": null,
+              "validated": false,
+              "note": "",
+              "absenceType": ""
+            },
+            "2026-11-11": {
+              "kind": "work",
+              "services": [
+                {
+                  "start": "17:00",
+                  "end": "22:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtn21sq6et5k"
+                }
+              ],
+              "actual": null,
+              "validated": false,
+              "note": "",
+              "absenceType": ""
+            },
+            "2026-11-12": {
+              "kind": "work",
+              "services": [
+                {
+                  "start": "17:00",
+                  "end": "22:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtn21sq6et5k"
+                }
+              ],
+              "actual": null,
+              "validated": false,
+              "note": "",
+              "absenceType": ""
+            },
+            "2026-11-13": {
+              "kind": "work",
+              "services": [
+                {
+                  "start": "17:00",
+                  "end": "22:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtn21sq6et5k"
+                }
+              ],
+              "actual": null,
+              "validated": false,
+              "note": "",
+              "absenceType": ""
+            },
+            "2026-11-16": {
+              "kind": "work",
+              "services": [
+                {
+                  "start": "17:00",
+                  "end": "22:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtn21sq6et5k"
+                }
+              ],
+              "actual": null,
+              "validated": false,
+              "note": "",
+              "absenceType": ""
+            },
+            "2026-11-17": {
+              "kind": "work",
+              "services": [
+                {
+                  "start": "17:00",
+                  "end": "22:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtn21sq6et5k"
+                }
+              ],
+              "actual": null,
+              "validated": false,
+              "note": "",
+              "absenceType": ""
+            },
+            "2026-11-18": {
+              "kind": "work",
+              "services": [
+                {
+                  "start": "17:00",
+                  "end": "22:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtn21sq6et5k"
+                }
+              ],
+              "actual": null,
+              "validated": false,
+              "note": "",
+              "absenceType": ""
+            },
+            "2026-11-19": {
+              "kind": "work",
+              "services": [
+                {
+                  "start": "17:00",
+                  "end": "22:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtn21sq6et5k"
+                }
+              ],
+              "actual": null,
+              "validated": false,
+              "note": "",
+              "absenceType": ""
+            },
+            "2026-11-20": {
+              "kind": "work",
+              "services": [
+                {
+                  "start": "17:00",
+                  "end": "22:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtn21sq6et5k"
+                }
+              ],
+              "actual": null,
+              "validated": false,
+              "note": "",
+              "absenceType": ""
+            }
+          }
         }
       },
       "2026-12": {
