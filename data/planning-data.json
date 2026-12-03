@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-03T17:10:46.487Z",
+  "savedAt": "2026-12-03T17:10:50.685Z",
   "data": {
     "restaurants": [
       {
@@ -1577,32 +1577,6 @@
       {
         "id": "emulf4w7qa8s0",
         "firstName": "Tiago",
-        "lastName": "",
-        "restaurantId": "rmtllt5zw7pvd",
-        "role": "Employé polyvalent",
-        "pole": "salle",
-        "contractType": "CDI",
-        "weeklyHours": 25,
-        "startDate": "2026-10-19",
-        "endDate": "",
-        "essaiFin": "",
-        "essaiValideLe": "",
-        "phone": "",
-        "birthDate": "",
-        "joursTravailles": [
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "canReplace": true,
-        "active": true,
-        "note": ""
-      },
-      {
-        "id": "emulf5x6s7fkg",
-        "firstName": "Julien",
         "lastName": "",
         "restaurantId": "rmtllt5zw7pvd",
         "role": "Employé polyvalent",
