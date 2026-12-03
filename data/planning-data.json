@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-03T16:55:03.294Z",
+  "savedAt": "2026-12-03T17:00:41.076Z",
   "data": {
     "restaurants": [
       {
@@ -1327,14 +1327,23 @@
         "id": "emtn20o2qvxu2",
         "firstName": "Mané",
         "lastName": "TESTARD",
-        "restaurantId": "rmtllt5zw7pvd",
+        "restaurantId": "rmtllse7xhmc5",
         "role": "Assistant Manager",
         "pole": "salle",
         "contractType": "CDI",
         "weeklyHours": 39,
         "startDate": "2026-09-01",
         "endDate": "",
+        "essaiFin": "",
+        "essaiValideLe": "",
         "phone": "06 80 94 42 86",
+        "birthDate": "",
+        "joursTravailles": [
+          0,
+          1,
+          2,
+          3
+        ],
         "canReplace": true,
         "active": true,
         "note": ""
