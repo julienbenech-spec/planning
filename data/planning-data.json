@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-03T16:48:09.862Z",
+  "savedAt": "2026-12-03T16:48:17.604Z",
   "data": {
     "restaurants": [
       {
@@ -40054,6 +40054,21 @@
               "absenceType": ""
             },
             "2026-12-11": {
+              "kind": "work",
+              "services": [
+                {
+                  "start": "11:00",
+                  "end": "14:30",
+                  "breakMin": 0,
+                  "restaurantId": "rmtk6leibzojg"
+                }
+              ],
+              "actual": null,
+              "validated": false,
+              "note": "",
+              "absenceType": ""
+            },
+            "2026-12-07": {
               "kind": "work",
               "services": [
                 {
