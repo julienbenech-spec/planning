@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-03T17:10:50.685Z",
+  "savedAt": "2026-12-03T17:11:16.583Z",
   "data": {
     "restaurants": [
       {
@@ -1526,11 +1526,11 @@
         "id": "emu4b9wpfhllz",
         "firstName": "Jeff",
         "lastName": "West",
-        "restaurantId": "rmtk6leibzojg",
+        "restaurantId": "rmtllt5zw7pvd",
         "role": "Employé polyvalent",
         "pole": "salle",
         "contractType": "CDI",
-        "weeklyHours": 15,
+        "weeklyHours": 25,
         "startDate": "2026-09-21",
         "endDate": "",
         "essaiFin": "",
