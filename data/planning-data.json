@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-03T17:11:59.145Z",
+  "savedAt": "2026-12-03T17:12:19.517Z",
   "data": {
     "restaurants": [
       {
@@ -770,16 +770,17 @@
         "id": "emtk6mxt04e54",
         "firstName": "Célia",
         "lastName": "Rojel",
-        "restaurantId": "rmtk2324cb63x",
+        "restaurantId": "rmtllt5zw7pvd",
         "role": "Employé polyvalent",
         "pole": "salle",
         "contractType": "CDI",
-        "weeklyHours": 15,
+        "weeklyHours": 25,
         "startDate": "2025-11-10",
         "endDate": "",
         "essaiFin": "",
         "essaiValideLe": "",
         "phone": "",
+        "birthDate": "",
         "joursTravailles": [
           0,
           1,
