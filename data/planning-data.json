@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-03T17:00:41.076Z",
+  "savedAt": "2026-12-03T17:00:56.392Z",
   "data": {
     "restaurants": [
       {
@@ -39464,15 +39464,6 @@
               "perdue": true
             },
             "2026-12-06": {
-              "kind": "absence",
-              "absenceType": "",
-              "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
-            },
-            "2026-12-12": {
               "kind": "absence",
               "absenceType": "",
               "note": "",
