@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-03T17:09:28.710Z",
+  "savedAt": "2026-12-03T17:10:40.020Z",
   "data": {
     "restaurants": [
       {
@@ -1629,32 +1629,6 @@
       {
         "id": "emulf8fgy8xlc",
         "firstName": "Jeff",
-        "lastName": "",
-        "restaurantId": "rmtllt5zw7pvd",
-        "role": "Employé polyvalent",
-        "pole": "salle",
-        "contractType": "CDI",
-        "weeklyHours": 25,
-        "startDate": "2026-10-19",
-        "endDate": "",
-        "essaiFin": "",
-        "essaiValideLe": "",
-        "phone": "",
-        "birthDate": "",
-        "joursTravailles": [
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
-        "canReplace": true,
-        "active": true,
-        "note": ""
-      },
-      {
-        "id": "emulf9ga88lze",
-        "firstName": "Célia",
         "lastName": "",
         "restaurantId": "rmtllt5zw7pvd",
         "role": "Employé polyvalent",
@@ -38682,23 +38656,7 @@
           }
         },
         "emwds5lons6lk": {
-          "days": {
-            "2026-11-30": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            }
-          }
+          "days": {}
         },
         "emwds77wuvevh": {
           "days": {
@@ -39881,13 +39839,19 @@
               "absenceType": ""
             },
             "2026-12-25": {
-              "kind": "absence",
-              "absenceType": "",
+              "kind": "work",
+              "services": [
+                {
+                  "start": "11:00",
+                  "end": "14:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtk2324cb63x"
+                }
+              ],
+              "actual": null,
+              "validated": false,
               "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
+              "absenceType": ""
             },
             "2026-12-28": {
               "kind": "work",
@@ -41292,13 +41256,19 @@
               "absenceType": ""
             },
             "2026-12-25": {
-              "kind": "absence",
-              "absenceType": "",
+              "kind": "work",
+              "services": [
+                {
+                  "start": "10:00",
+                  "end": "15:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtk6leibzojg"
+                }
+              ],
+              "actual": null,
+              "validated": false,
               "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
+              "absenceType": ""
             },
             "2026-12-28": {
               "kind": "work",
@@ -41635,13 +41605,19 @@
               "absenceType": ""
             },
             "2026-12-25": {
-              "kind": "absence",
-              "absenceType": "",
+              "kind": "work",
+              "services": [
+                {
+                  "start": "11:00",
+                  "end": "14:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtk6leibzojg"
+                }
+              ],
+              "actual": null,
+              "validated": false,
               "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
+              "absenceType": ""
             },
             "2026-12-28": {
               "kind": "absence",
@@ -42021,13 +41997,19 @@
               "absenceType": ""
             },
             "2026-12-25": {
-              "kind": "absence",
-              "absenceType": "",
+              "kind": "work",
+              "services": [
+                {
+                  "start": "11:00",
+                  "end": "14:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtllry158ljc"
+                }
+              ],
+              "actual": null,
+              "validated": false,
               "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
+              "absenceType": ""
             },
             "2026-12-28": {
               "kind": "work",
@@ -42364,13 +42346,19 @@
               "absenceType": ""
             },
             "2026-12-25": {
-              "kind": "absence",
-              "absenceType": "",
+              "kind": "work",
+              "services": [
+                {
+                  "start": "10:00",
+                  "end": "15:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtllry158ljc"
+                }
+              ],
+              "actual": null,
+              "validated": false,
               "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
+              "absenceType": ""
             },
             "2026-12-28": {
               "kind": "work",
@@ -42692,22 +42680,34 @@
               "absenceType": ""
             },
             "2026-12-24": {
-              "kind": "absence",
-              "absenceType": "",
+              "kind": "work",
+              "services": [
+                {
+                  "start": "11:00",
+                  "end": "14:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtllry158ljc"
+                }
+              ],
+              "actual": null,
+              "validated": false,
               "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
+              "absenceType": ""
             },
             "2026-12-25": {
-              "kind": "absence",
-              "absenceType": "",
+              "kind": "work",
+              "services": [
+                {
+                  "start": "11:00",
+                  "end": "14:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtllry158ljc"
+                }
+              ],
+              "actual": null,
+              "validated": false,
               "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
+              "absenceType": ""
             },
             "2026-12-28": {
               "kind": "work",
@@ -43044,13 +43044,19 @@
               "absenceType": ""
             },
             "2026-12-25": {
-              "kind": "absence",
-              "absenceType": "",
+              "kind": "work",
+              "services": [
+                {
+                  "start": "10:00",
+                  "end": "14:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtllse7xhmc5"
+                }
+              ],
+              "actual": null,
+              "validated": false,
               "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
+              "absenceType": ""
             },
             "2026-12-28": {
               "kind": "work",
@@ -43387,13 +43393,19 @@
               "absenceType": ""
             },
             "2026-12-25": {
-              "kind": "absence",
-              "absenceType": "",
+              "kind": "work",
+              "services": [
+                {
+                  "start": "10:00",
+                  "end": "15:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtkhr59wg0go"
+                }
+              ],
+              "actual": null,
+              "validated": false,
               "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
+              "absenceType": ""
             },
             "2026-12-28": {
               "kind": "work",
@@ -43911,325 +43923,6 @@
                   "end": "22:00",
                   "breakMin": 0,
                   "restaurantId": "rmtn21sq6et5k"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            }
-          }
-        },
-        "emwds5lons6lk": {
-          "days": {
-            "2026-12-21": {
-              "kind": "absence",
-              "absenceType": "CP",
-              "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
-            },
-            "2026-12-22": {
-              "kind": "absence",
-              "absenceType": "CP",
-              "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
-            },
-            "2026-12-23": {
-              "kind": "absence",
-              "absenceType": "CP",
-              "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
-            },
-            "2026-12-24": {
-              "kind": "absence",
-              "absenceType": "CP",
-              "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
-            },
-            "2026-12-25": {
-              "kind": "absence",
-              "absenceType": "CP",
-              "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
-            },
-            "2026-12-01": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-02": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-03": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-04": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-07": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-08": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-09": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-10": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-11": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-14": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-15": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-16": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-17": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-18": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-28": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-29": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-30": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-31": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
                 }
               ],
               "actual": null,
