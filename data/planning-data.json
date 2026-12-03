@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-03T17:08:35.002Z",
+  "savedAt": "2026-12-03T17:08:41.509Z",
   "data": {
     "restaurants": [
       {
@@ -43062,19 +43062,13 @@
               "absenceType": ""
             },
             "2026-12-25": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "10:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllse7xhmc5"
-                }
-              ],
-              "actual": null,
-              "validated": false,
+              "kind": "absence",
+              "absenceType": "",
               "note": "",
-              "absenceType": ""
+              "services": [],
+              "actual": 0,
+              "validated": true,
+              "perdue": true
             },
             "2026-12-28": {
               "kind": "work",
