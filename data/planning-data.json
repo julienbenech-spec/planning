@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-03T16:40:06.777Z",
+  "savedAt": "2026-12-03T16:40:11.702Z",
   "data": {
     "restaurants": [
       {
@@ -40852,21 +40852,6 @@
               "note": "",
               "absenceType": ""
             },
-            "2026-12-06": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "10:00",
-                  "end": "15:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtk6leibzojg"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
             "2026-12-07": {
               "kind": "work",
               "services": [
@@ -40928,21 +40913,6 @@
               "absenceType": ""
             },
             "2026-12-11": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "10:00",
-                  "end": "15:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtk6leibzojg"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-12": {
               "kind": "work",
               "services": [
                 {
