@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-03T17:04:12.538Z",
+  "savedAt": "2026-12-03T17:04:25.737Z",
   "data": {
     "restaurants": [
       {
@@ -43855,46 +43855,22 @@
               "absenceType": ""
             },
             "2026-12-24": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "09:30",
-                  "end": "15:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllse7xhmc5"
-                },
-                {
-                  "start": "17:00",
-                  "end": "22:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtn21sq6et5k"
-                }
-              ],
-              "actual": null,
-              "validated": false,
+              "kind": "absence",
+              "absenceType": "",
               "note": "",
-              "absenceType": ""
+              "services": [],
+              "actual": 0,
+              "validated": true,
+              "perdue": true
             },
             "2026-12-25": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "09:30",
-                  "end": "15:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllse7xhmc5"
-                },
-                {
-                  "start": "17:00",
-                  "end": "22:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtn21sq6et5k"
-                }
-              ],
-              "actual": null,
-              "validated": false,
+              "kind": "absence",
+              "absenceType": "",
               "note": "",
-              "absenceType": ""
+              "services": [],
+              "actual": 0,
+              "validated": true,
+              "perdue": true
             },
             "2026-12-28": {
               "kind": "work",
