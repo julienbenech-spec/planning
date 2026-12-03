@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-03T17:11:51.538Z",
+  "savedAt": "2026-12-03T17:11:59.145Z",
   "data": {
     "restaurants": [
       {
@@ -1608,7 +1608,7 @@
         "role": "Employé polyvalent",
         "pole": "salle",
         "contractType": "CDI",
-        "weeklyHours": 15,
+        "weeklyHours": 16,
         "startDate": "2026-11-16",
         "endDate": "",
         "essaiFin": "",
