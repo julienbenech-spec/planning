@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-03T16:53:50.582Z",
+  "savedAt": "2026-12-03T16:53:56.092Z",
   "data": {
     "restaurants": [
       {
@@ -1263,7 +1263,7 @@
           4
         ],
         "canReplace": true,
-        "active": true,
+        "active": false,
         "note": ""
       },
       {
