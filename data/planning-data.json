@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-03T16:44:42.459Z",
+  "savedAt": "2026-12-03T16:46:30.124Z",
   "data": {
     "restaurants": [
       {
@@ -41463,6 +41463,73 @@
               "perdue": true
             }
           }
+        },
+        "emwds3fwhb6mw": {
+          "days": {
+            "2026-12-23": {
+              "kind": "absence",
+              "absenceType": "CP",
+              "note": "",
+              "services": [],
+              "actual": 0,
+              "validated": true,
+              "perdue": true
+            },
+            "2026-12-24": {
+              "kind": "absence",
+              "absenceType": "CP",
+              "note": "",
+              "services": [],
+              "actual": 0,
+              "validated": true,
+              "perdue": true
+            },
+            "2026-12-25": {
+              "kind": "absence",
+              "absenceType": "CP",
+              "note": "",
+              "services": [],
+              "actual": 0,
+              "validated": true,
+              "perdue": true
+            },
+            "2026-12-28": {
+              "kind": "absence",
+              "absenceType": "CP",
+              "note": "",
+              "services": [],
+              "actual": 0,
+              "validated": true,
+              "perdue": true
+            },
+            "2026-12-29": {
+              "kind": "absence",
+              "absenceType": "CP",
+              "note": "",
+              "services": [],
+              "actual": 0,
+              "validated": true,
+              "perdue": true
+            },
+            "2026-12-30": {
+              "kind": "absence",
+              "absenceType": "CP",
+              "note": "",
+              "services": [],
+              "actual": 0,
+              "validated": true,
+              "perdue": true
+            },
+            "2026-12-31": {
+              "kind": "absence",
+              "absenceType": "CP",
+              "note": "",
+              "services": [],
+              "actual": 0,
+              "validated": true,
+              "perdue": true
+            }
+          }
         }
       },
       "2027-01": {
@@ -42213,6 +42280,19 @@
             "2027-01-01": {
               "kind": "absence",
               "absenceType": "",
+              "note": "",
+              "services": [],
+              "actual": 0,
+              "validated": true,
+              "perdue": true
+            }
+          }
+        },
+        "emwds3fwhb6mw": {
+          "days": {
+            "2027-01-01": {
+              "kind": "absence",
+              "absenceType": "CP",
               "note": "",
               "services": [],
               "actual": 0,
