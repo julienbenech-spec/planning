@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-04T16:00:37.874Z",
+  "savedAt": "2026-12-04T16:00:43.746Z",
   "data": {
     "restaurants": [
       {
@@ -39856,15 +39856,6 @@
               "validated": true,
               "note": "École"
             },
-            "2026-12-21": {
-              "kind": "absence",
-              "absenceType": "CP",
-              "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
-            },
             "2026-12-22": {
               "kind": "absence",
               "absenceType": "CP",
@@ -41702,36 +41693,6 @@
               "absenceType": ""
             },
             "2026-12-18": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtk6leibzojg"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-24": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtk6leibzojg"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
-            "2026-12-25": {
               "kind": "work",
               "services": [
                 {
