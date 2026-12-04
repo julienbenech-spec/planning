@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-04T16:00:58.150Z",
+  "savedAt": "2026-12-04T16:01:02.519Z",
   "data": {
     "restaurants": [
       {
@@ -38799,15 +38799,6 @@
               "validated": true,
               "note": "École"
             },
-            "2026-12-24": {
-              "kind": "absence",
-              "absenceType": "CP",
-              "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
-            },
             "2026-12-25": {
               "kind": "absence",
               "absenceType": "FORM",
@@ -38943,15 +38934,6 @@
               "validated": false,
               "note": "",
               "absenceType": ""
-            },
-            "2026-12-23": {
-              "kind": "absence",
-              "absenceType": "CP",
-              "note": "",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "perdue": true
             },
             "2026-12-28": {
               "kind": "work",
