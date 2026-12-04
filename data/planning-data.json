@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-04T16:01:02.519Z",
+  "savedAt": "2026-12-04T16:01:06.751Z",
   "data": {
     "restaurants": [
       {
@@ -38792,14 +38792,6 @@
               "note": "École"
             },
             "2026-12-18": {
-              "kind": "absence",
-              "absenceType": "FORM",
-              "services": [],
-              "actual": 0,
-              "validated": true,
-              "note": "École"
-            },
-            "2026-12-25": {
               "kind": "absence",
               "absenceType": "FORM",
               "services": [],
