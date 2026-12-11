@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-11T08:35:18.600Z",
+  "savedAt": "2026-12-11T08:35:21.792Z",
   "data": {
     "restaurants": [
       {
@@ -44792,6 +44792,45 @@
               "services": [],
               "actual": 0,
               "validated": true,
+              "perdue": true
+            }
+          }
+        },
+        "emtlqb2iv05ge": {
+          "days": {
+            "2026-12-25": {
+              "kind": "absence",
+              "absenceType": "CP",
+              "services": [],
+              "actual": 0,
+              "validated": true,
+              "note": "Fermeture",
+              "perdue": true
+            }
+          }
+        },
+        "emtlqbyrsyyvq": {
+          "days": {
+            "2026-12-25": {
+              "kind": "absence",
+              "absenceType": "CP",
+              "services": [],
+              "actual": 0,
+              "validated": true,
+              "note": "Fermeture",
+              "perdue": true
+            }
+          }
+        },
+        "emtlqd0b6a0nk": {
+          "days": {
+            "2026-12-25": {
+              "kind": "absence",
+              "absenceType": "CP",
+              "services": [],
+              "actual": 0,
+              "validated": true,
+              "note": "Fermeture",
               "perdue": true
             }
           }
