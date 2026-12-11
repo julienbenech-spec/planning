@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-11T08:34:49.186Z",
+  "savedAt": "2026-12-11T08:34:55.007Z",
   "data": {
     "restaurants": [
       {
@@ -44985,21 +44985,6 @@
               "validated": true,
               "note": "École"
             },
-            "2027-01-01": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "10:00",
-                  "end": "15:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtk2324cb63x"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
             "2027-01-04": {
               "kind": "work",
               "services": [
@@ -45523,23 +45508,7 @@
           }
         },
         "emu5qfm09y1yv": {
-          "days": {
-            "2027-01-01": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtk2324cb63x"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            }
-          }
+          "days": {}
         },
         "emu4b9wpfhllz": {
           "days": {
