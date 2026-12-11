@@ -68,3 +68,11 @@ Test navigateur (Node.js et Playwright avec Chromium installés) :
 ```bash
 node tests/team-refresh.cjs
 ```
+
+Dans les vues planning (semaine, mois/période et fiche salarié), une fermeture
+du restaurant prend priorité sur une absence : « Fermé » / « F », sans compter
+une absence dans les totaux de présentation. Les absences sources, validations
+et données de paie restent inchangées. Les services de travail explicitement
+saisis pendant une fermeture restent visibles.
+
+Test : `node tests/closure-display.cjs`.

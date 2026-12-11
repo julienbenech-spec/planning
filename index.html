@@ -1854,7 +1854,10 @@ function viewFicheSalarie(e){
   for (const d of dates){
     const day = Store.dayOf(e.id, d);
     if (!day) continue;
-    if (day.kind==="absence"){ absN++; abs[day.absenceType]=(abs[day.absenceType]||0)+1; continue; }
+    if (day.kind==="absence"){
+      if (!fermetureEmp(e, d)){ absN++; abs[day.absenceType]=(abs[day.absenceType]||0)+1; }
+      continue;
+    }
     if (day.kind!=="work") continue;
     const p = dayPlannedHours(day), a = dayActualHours(day);
     planif+=p; reel+=a; jours++;
@@ -1889,7 +1892,10 @@ function viewFicheSalarie(e){
         title: dansMois ? (hors ? "Hors contrat — "+hors : frDateLong(d)) : "",
         onclick: dansMois ? (()=>openDayModal(e, d)) : null});
       cell.appendChild(el("div",{class:"fichecal-num"}, String(parseYmd(d).getDate())));
-      if (day && day.kind==="absence"){
+      if (dansMois && fermetureEmp(e, d) && (!day || day.kind === "absence")){
+        cell.title = "Restaurant fermé — " + motifFermeture(fermetureEmp(e, d));
+        cell.appendChild(el("span",{class:"chip ferm"}, "Fermé"));
+      } else if (day && day.kind==="absence"){
         const a = ABSENCES.find(x=>x.id===day.absenceType) || {label:day.absenceType||"Absence"};
         cell.appendChild(el("span",{class:"chip abs"}, a.label));
       } else if (day && day.kind==="work"){
@@ -2147,7 +2153,7 @@ function planCell(e, date, day, home){
     td.classList.add("jferme");
     btn.title = "Restaurant fermé — "+motifFermeture(ferm)+(btn.title ? " · "+btn.title : "");
   }
-  if (!day){
+  if (!day || (ferm && day.kind === "absence")){
     if (ferm) btn.appendChild(el("span",{class:"chip ferm"},"Fermé"));
     else if (!hors && reposHabituel(e, date)) btn.appendChild(el("span",{class:"reposhab"},"repos"));
     else btn.appendChild(el("span",{class:"plus"},"+"));
@@ -2525,7 +2531,9 @@ function openCibleModal(restoId){
 }
 
 /* ---------- vue : planning au mois ---------- */
-function dayCode(day, homeId){
+function dayCode(day, homeId, date){
+  if (fermetureDe(restoById(homeId), date) && (!day || day.kind === "absence"))
+    return {txt:"F", cls:"jferme", title:"Restaurant fermé"};
   if (!day) return null;
   /* le motif est enregistré mais volontairement masqué sur le planning */
   if (day.kind === "absence") return {txt:"ABS", cls:"abs", title:"Absence"};
@@ -2634,12 +2642,12 @@ function grillePlan(wrap, dates, opts){
       let h = 0, absN = 0;
       dates.forEach((d,i) => {
         const day = Store.dayOf(e.id, d);
-        const code = dayCode(day, e.restaurantId);
+        const code = dayCode(day, e.restaurantId, d);
         if (day && day.kind==="work"){
           h += dayPlannedHours(day);
           if (contratCouvre(e, d)) effectif[i]++;
         }
-        if (day && day.kind==="absence") absN++;
+        if (day && day.kind==="absence" && !fermetureEmp(e, d)) absN++;
         const dd = parseYmd(d);
         const we = dd.getDay()===0 || dd.getDay()===6;
         const hors = raisonHorsContrat(e, d);
@@ -2684,6 +2692,7 @@ function grillePlan(wrap, dates, opts){
     el("span",null, el("span",{class:"swatch chip work",style:"padding:0"}), "M midi · S soir · C coupure"),
     el("span",null, el("span",{class:"swatch chip renfort",style:"padding:0"}), "Renfort dans un autre restaurant"),
     el("span",null, el("span",{class:"swatch chip abs",style:"padding:0"}), "ABS absence"),
+    el("span",null, "F restaurant fermé"),
     el("span",null, el("span",{class:"swatch chip ferm",style:"padding:0"}), "F restaurant fermé"),
     el("span",null, el("span",{class:"swatch",style:"border-color:var(--border-strong);background-image:repeating-linear-gradient(45deg,transparent,transparent 3px,var(--border) 3px,var(--border) 4px)"}), "hors contrat"),
     el("span",null,"Survolez une case pour les horaires, cliquez pour modifier. Le motif d'absence reste consultable dans « Heures & absences ».")));
