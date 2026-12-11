@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-11T08:35:21.792Z",
+  "savedAt": "2026-12-11T08:37:20.231Z",
   "data": {
     "restaurants": [
       {
@@ -103,6 +103,11 @@
             "du": "2026-12-25",
             "au": "2026-12-25",
             "motif": ""
+          },
+          {
+            "du": "2027-01-01",
+            "au": "2027-01-01",
+            "motif": ""
           }
         ]
       },
@@ -204,7 +209,7 @@
         "fermetures": [
           {
             "du": "2026-12-25",
-            "au": "2027-01-25",
+            "au": "2026-12-25",
             "motif": ""
           },
           {
@@ -312,7 +317,7 @@
         "fermetures": [
           {
             "du": "2026-12-25",
-            "au": "2027-01-25",
+            "au": "2026-12-25",
             "motif": ""
           },
           {
@@ -420,7 +425,7 @@
         "fermetures": [
           {
             "du": "2026-12-25",
-            "au": "2027-01-25",
+            "au": "2026-12-25",
             "motif": ""
           },
           {
@@ -528,7 +533,7 @@
         "fermetures": [
           {
             "du": "2026-12-25",
-            "au": "2027-01-25",
+            "au": "2026-12-25",
             "motif": ""
           },
           {
@@ -636,7 +641,7 @@
         "fermetures": [
           {
             "du": "2026-12-25",
-            "au": "2027-01-25",
+            "au": "2026-12-25",
             "motif": ""
           },
           {
@@ -744,7 +749,7 @@
         "fermetures": [
           {
             "du": "2026-12-25",
-            "au": "2027-01-25",
+            "au": "2026-12-25",
             "motif": ""
           },
           {
@@ -817,7 +822,7 @@
         "fermetures": [
           {
             "du": "2026-12-25",
-            "au": "2027-01-25",
+            "au": "2026-12-25",
             "motif": ""
           },
           {
@@ -840,7 +845,7 @@
         "fermetures": [
           {
             "du": "2026-12-25",
-            "au": "2027-01-25",
+            "au": "2026-12-25",
             "motif": ""
           },
           {
@@ -40387,21 +40392,6 @@
               "note": "",
               "absenceType": ""
             },
-            "2026-12-25": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:30",
-                  "end": "14:30",
-                  "breakMin": 0,
-                  "restaurantId": "rmtk2324cb63x"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
             "2026-12-28": {
               "kind": "work",
               "services": [
@@ -45098,21 +45088,6 @@
         },
         "emtk6mxt04e54": {
           "days": {
-            "2027-01-01": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtk2324cb63x"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            },
             "2027-01-04": {
               "kind": "work",
               "services": [
@@ -45504,64 +45479,17 @@
               "actual": 0,
               "validated": true,
               "note": "École"
-            },
-            "2027-01-01": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:30",
-                  "breakMin": 0,
-                  "restaurantId": "rmtk6leibzojg"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
             }
           }
         },
         "emu5od9jn8v6i": {
-          "days": {
-            "2027-01-01": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:30",
-                  "end": "14:30",
-                  "breakMin": 0,
-                  "restaurantId": "rmtk2324cb63x"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            }
-          }
+          "days": {}
         },
         "emu5qfm09y1yv": {
           "days": {}
         },
         "emu4b9wpfhllz": {
-          "days": {
-            "2027-01-01": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "10:00",
-                  "end": "15:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtk6leibzojg"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            }
-          }
+          "days": {}
         },
         "emwdrwbsvkli1": {
           "days": {
@@ -45590,23 +45518,7 @@
           }
         },
         "emtn1il5b774k": {
-          "days": {
-            "2027-01-01": {
-              "kind": "work",
-              "services": [
-                {
-                  "start": "11:00",
-                  "end": "14:00",
-                  "breakMin": 0,
-                  "restaurantId": "rmtllsmp91zz2"
-                }
-              ],
-              "actual": null,
-              "validated": false,
-              "note": "",
-              "absenceType": ""
-            }
-          }
+          "days": {}
         },
         "emtn1k5fyg9ju": {
           "days": {
