@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-08T15:54:19.288Z",
+  "savedAt": "2026-12-11T08:30:53.678Z",
   "data": {
     "restaurants": [
       {
@@ -21,7 +21,7 @@
             },
             "midi": {
               "cui": 3,
-              "sal": 3,
+              "sal": 4,
               "ferme": false
             }
           },
@@ -33,7 +33,7 @@
             },
             "midi": {
               "cui": 3,
-              "sal": 3,
+              "sal": 4,
               "ferme": false
             }
           },
@@ -45,7 +45,7 @@
             },
             "midi": {
               "cui": 3,
-              "sal": 3,
+              "sal": 4,
               "ferme": false
             }
           },
@@ -57,7 +57,7 @@
             },
             "midi": {
               "cui": 3,
-              "sal": 3,
+              "sal": 4,
               "ferme": false
             }
           },
@@ -69,7 +69,7 @@
             },
             "midi": {
               "cui": 3,
-              "sal": 3,
+              "sal": 4,
               "ferme": false
             }
           },
@@ -97,7 +97,8 @@
               "ferme": true
             }
           }
-        }
+        },
+        "fermetures": []
       },
       {
         "id": "rmtk6leibzojg",
