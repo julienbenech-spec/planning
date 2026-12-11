@@ -55,3 +55,16 @@ saisies ne peuvent pas etre envoyees vers GitHub.
 Attention : le depot `planning` est public. Les donnees sauvegardees dans
 `data/planning-data.json` deviennent donc lisibles par toute personne qui a
 l'URL du depot.
+
+## Actualisation des données partagées
+
+Le mode équipe relit les données toutes les 30 secondes et au retour sur la page.
+Cette lecture ne sauvegarde rien sur le serveur. Elle est reportée si une modale
+est ouverte ou si une sauvegarde locale est en attente/en erreur. Une saisie
+commencée pendant la requête est également préservée.
+
+Test navigateur (Node.js et Playwright avec Chromium installés) :
+
+```bash
+node tests/team-refresh.cjs
+```

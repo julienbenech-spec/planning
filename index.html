@@ -771,6 +771,39 @@ const Store = {
       await this.replierLocal("Synchronisation équipe indisponible");
     }
   },
+  /* Actualisation en lecture seule : ne pas écraser une saisie ou une modale ouverte. */
+  async refreshTeamSync(){
+    const busy = () => this.mode !== "team" || !S.ready || this.remoteSaving || this.remoteDirty
+      || this.teamRefreshing || document.hidden
+      || ["En attente équipe", "Sauvegarde équipe", "Erreur équipe"].includes(S.syncStatus)
+      || document.getElementById("modal-root").hasChildNodes();
+    if (busy()) return;
+    const before = JSON.stringify(this.snapshot().data);
+    this.teamRefreshing = true;
+    try{
+      const res = await fetch(this.teamSyncUrl() + "/snapshot", {
+        headers: this.teamHeaders(), cache: "no-store"
+      });
+      if (!res.ok) return;
+      const remote = await res.json();
+      /* Une saisie a pu commencer pendant la requête : la laisser prioritaire. */
+      if (this.mode !== "team" || this.remoteSaving || this.remoteDirty
+        || ["En attente équipe", "Sauvegarde équipe", "Erreur équipe"].includes(S.syncStatus)
+        || document.getElementById("modal-root").hasChildNodes()
+        || JSON.stringify(this.snapshot().data) !== before) return;
+      if (!remote || !remote.data || !Array.isArray(remote.data.restaurants)
+        || !Array.isArray(remote.data.employees) || !remote.data.months) return;
+      if (JSON.stringify(remote.data) === before) return;
+      this.applySnapshot(remote);
+      try { localStorage.setItem(this.KEY, JSON.stringify(remote)); } catch(e){}
+      S.syncStatus = "Synchronisé équipe";
+      render(); paintSaveState();
+    }catch(e){
+      console.warn("team refresh", e);
+    }finally{
+      this.teamRefreshing = false;
+    }
+  },
   /* Lit le fichier de données publié à côté de la page. null si absent
      ou vide — dans l'artefact la requête est bloquée, on retombe donc
      silencieusement sur le stockage local. */
@@ -1075,6 +1108,11 @@ window.addEventListener("storage", ev => {
     paintSaveState();
   } catch(e){}
 });
+
+/* Recevoir les corrections des autres postes sans recharger ni sauvegarder. */
+window.addEventListener("focus", () => Store.refreshTeamSync());
+document.addEventListener("visibilitychange", () => { if (!document.hidden) Store.refreshTeamSync(); });
+setInterval(() => Store.refreshTeamSync(), 30000);
 
 /* ---------- calculs ---------- */
 function dayPlannedHours(day){
