@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "savedAt": "2026-12-17T14:58:22.503Z",
+  "savedAt": "2026-12-17T15:25:45.233Z",
   "data": {
     "restaurants": [
       {
@@ -29778,6 +29778,21 @@
               "validated": false,
               "note": "",
               "absenceType": ""
+            },
+            "2026-11-30": {
+              "kind": "work",
+              "services": [
+                {
+                  "start": "11:00",
+                  "end": "15:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtk2324cb63x"
+                }
+              ],
+              "actual": null,
+              "validated": false,
+              "note": "",
+              "absenceType": ""
             }
           }
         },
@@ -44906,6 +44921,21 @@
               "validated": true,
               "note": "Fermeture",
               "perdue": true
+            },
+            "2026-12-04": {
+              "kind": "work",
+              "services": [
+                {
+                  "start": "11:00",
+                  "end": "15:00",
+                  "breakMin": 0,
+                  "restaurantId": "rmtk2324cb63x"
+                }
+              ],
+              "actual": null,
+              "validated": false,
+              "note": "",
+              "absenceType": ""
             }
           }
         }
